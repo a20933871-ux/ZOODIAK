@@ -22,9 +22,9 @@ from telegram.ext import (
 from telegram.request import HTTPXRequest
 
 # ================= CONFIG ================= #
-TOKEN = "8676553957:AAG2w-W3mzC4HvHivUBeN1Dr3DJc3Bw2IfY"
-BOT_USERNAME = "VotXify_bot"
-OWNER_ID = 8254637769
+TOKEN = os.getenv("BOT_TOKEN")
+BOT_USERNAME = "memorfinis_bot"
+OWNER_ID = 6708753221
 
 # ================= PREMIUM EMOJIS ================= #
 EMOJI_VOTE = "5267095979097610740"
